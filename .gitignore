@@ -9,10 +9,9 @@ build/
 *.mobileprovision
 *.orig.*
 web-build/
-.env
-.env.local
 android/local.properties
 android/.gradle
 ios/Pods/
 scratch/
 *.log
+config.bat
